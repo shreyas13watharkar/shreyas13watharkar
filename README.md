@@ -1,4 +1,4 @@
-# Hey there! 👋 I'm Shreyas Watharkar
+# Shreyas Watharkar
 
 ### 💻 Computer Science Student | Backend Developer | Problem Solver
 
